@@ -1,0 +1,23 @@
+# secrets
+.env
+*.env
+backend/.env
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+node_modules/
+.next/
+
+# local data
+backend/qdrant_storage/
+backend/temp_repos/
+*.log
+backend/data/
+
+backend/qdrant_db/
